@@ -1,6 +1,21 @@
 {
   "clanky": [
     {
+      "slug": "kterou-pisnicku-mam-nejradsi",
+      "datum": "2026-12-30",
+      "nadpis": "Kterou svoji písničku mám nejradši? Neumím to říct",
+      "perex": "Mohlo by se zdát, že Otevřená srdce – vyhrávala hitparádu a lidi ji poslouchají nejraději. Jenže já znám příběh každé z nich. A s písničkama je to jako s dětma.",
+      "obrazek": "assets/img/pribeh.jpg",
+      "obrazekOg": "assets/img/pribeh.jpg",
+      "stitky": [
+        "Písničky",
+        "Otevřená srdce",
+        "Ze zákulisí"
+      ],
+      "obsah": "<p>Na tuhle otázku se mě lidi ptají rádi: <strong>„A kterou svoji písničku máš nejradši?“</strong> Vypadá nevinně. A já na ni pokaždé začnu koktat.</p><h2>Nabízí se Otevřená srdce</h2><p>Mohlo by se zdát, že je to jasné. <strong>Otevřená srdce</strong> vyhrávala hitparádu – v České dvanáctce na Dvojce Českého rozhlasu se držela dvanáct týdnů, osmkrát byla první a nakonec z toho byla Zlatá dvanáctka. Jmenuje se po ní moje první deska a lidi ji poslouchají nejraději.</p><p>Mám z toho obrovskou radost. Jenže to, že je písnička nejúspěšnější, ještě neznamená, že ji mám radši než ostatní.</p><figure class=\"article-video\"><iframe src=\"https://www.youtube-nocookie.com/embed/LtT4Y3g-II0\" title=\"Otevřená srdce – František Zeman (oficiální video)\" loading=\"lazy\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen style=\"width:100%;aspect-ratio:16/9;border:0;border-radius:var(--radius);background:#000\"></iframe><figcaption>Otevřená srdce – oficiální klip</figcaption></figure><h2>Je to jako s dětma</h2><p>Zeptejte se rodiče, které dítě má nejradši. Jedno nosí domů samé jedničky, druhé je tišší a třetí občas zlobí. A stejně vám každý normální táta řekne, že je má rád všechny stejně.</p><blockquote>S písničkama je to jako s dětma. Mám je rád všechny stejně.</blockquote><p>U těch svých totiž neslyším jen melodii a text. <strong>Znám jejich příběh.</strong> Vím, jak která vznikla a co je za ní. Vy slyšíte pár minut hudby, já celou cestu, která k nim vedla. A proto to neumím říct. Všechny jsou pro mě krásné, <strong>Vlak z dětství</strong> i <strong>Usínáš</strong>, <strong>Děvčata</strong> i <strong>Vlastní slunce</strong>. Jen každá jinak.</p><h2>A která je ta vaše?</h2><p>Já si vybrat nemůžu, vy ano. Pusťte si <a href=\"index.html#hudba\">obě alba</a> nebo <a href=\"videa.html#klipy\">klipy</a> a napište mi na <a href=\"mailto:info@frantisekzeman.cz\">info@frantisekzeman.cz</a>, která písnička je ta vaše a proč. Moc rád si to přečtu.</p><p>A slibuju, že těm ostatním to neřeknu.</p>",
+      "galerie": []
+    },
+    {
       "slug": "novy-rok-2027-trebon",
       "datum": "2026-12-24",
       "nadpis": "Nový rok začneme muzikou: 1. ledna hrajeme na náměstí v Třeboni",
