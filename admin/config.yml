@@ -82,7 +82,8 @@ collections:
                 default: []
                 fields:
                   - { label: "Název", name: nazev, widget: string }
-                  - { label: "Odkaz na YouTube (nebo jen ID videa)", name: youtube, widget: string, hint: "Můžeš vložit celou adresu, i ze Shorts – ID se vytáhne samo." }
+                  - { label: "Odkaz na YouTube (nebo jen ID videa)", name: youtube, widget: string, required: false, default: "", hint: "Můžeš vložit celou adresu, i ze Shorts – ID se vytáhne samo." }
+                  - { label: "Nebo vlastní video (MP4 do 10 MB)", name: soubor, widget: file, required: false }
                   - { label: "Popisek pod videem", name: popis, widget: string, required: false, default: "" }
                   - { label: "Vlastní náhledový obrázek (volitelné)", name: nahled, widget: image, required: false, default: "" }
       - name: blog

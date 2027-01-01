@@ -69,6 +69,33 @@
       ]
     },
     {
+      "id": "trebon-2027",
+      "nazev": "Živě: Nový rok 2027 v Třeboni",
+      "popis": "Novoroční setkání na Masarykově náměstí v Třeboni, 1. ledna 2027. Tři písničky jen ve dvou: František Zeman (zpěv, kytara) a Pavel Barnáš (violoncello).",
+      "datum": "2027-01-01",
+      "format": "vyska",
+      "videa": [
+        {
+          "nazev": "Bez křídel",
+          "soubor": "assets/img/blog/novy-rok-2027-trebon-ohlednuti/trebon-bez-kridel.mp4",
+          "popis": "Kytara, hlas a violoncello pod podloubím",
+          "nahled": "assets/img/blog/novy-rok-2027-trebon-ohlednuti/poster-bez-kridel.jpg"
+        },
+        {
+          "nazev": "Mám svý chyby",
+          "soubor": "assets/img/blog/novy-rok-2027-trebon-ohlednuti/trebon-mam-svy-chyby.mp4",
+          "popis": "Komorní verze písně z alba Otevřená srdce",
+          "nahled": "assets/img/blog/novy-rok-2027-trebon-ohlednuti/poster-mam-svy-chyby.jpg"
+        },
+        {
+          "nazev": "Děvčata",
+          "soubor": "assets/img/blog/novy-rok-2027-trebon-ohlednuti/trebon-devcata.mp4",
+          "popis": "Veselý závěr novoročního hraní",
+          "nahled": "assets/img/blog/novy-rok-2027-trebon-ohlednuti/poster-devcata.jpg"
+        }
+      ]
+    },
+    {
       "id": "dracice-2026",
       "nazev": "Živě: Folk & Country na Dračici 2026",
       "popis": "Záběry z Folk & Country festivalu v bývalém lomu u Suchdola nad Lužnicí – 21. srpna 2026, s Josefem Štěpánkem, Daliborem Cidlinským jr., Janou Štěpánkovou a Pavlem Barnášem na violoncello.",

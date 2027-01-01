@@ -1,6 +1,43 @@
 {
   "clanky": [
     {
+      "slug": "novy-rok-2027-trebon-ohlednuti",
+      "datum": "2027-01-01",
+      "nadpis": "Nový rok v Třeboni: tři písničky, violoncello a plné náměstí",
+      "perex": "První den roku 2027 jsme s Pavlem Barnášem hráli na Masarykově náměstí v Třeboni. Jenom tři písničky, zato plné náměstí a skvělá atmosféra. Podívejte se na videa a fotky.",
+      "obrazek": "assets/img/blog/novy-rok-2027-trebon-ohlednuti/cover.jpg",
+      "obrazekOg": "assets/img/blog/novy-rok-2027-trebon-ohlednuti/cover-og.jpg",
+      "stitky": [
+        "Koncerty",
+        "Třeboň",
+        "Nový rok 2027",
+        "Ohlédnutí"
+      ],
+      "obsah": "<p>Lepší první leden si neumím představit. <strong>V pátek 1. ledna 2027</strong> jsme s <strong>Pavlem Barnášem</strong> a jeho violoncellem hráli na novoročním setkání v <strong>Třeboni</strong>. Masarykovo náměstí bylo <strong>plné lidí</strong> a atmosféra skvělá.</p><h2>Tři písničky stačily</h2><p>Zahráli jsme jenom tři: <strong>Bez křídel</strong>, <strong>Mám svý chyby</strong> a <strong>Děvčata</strong>. Jedna kytara, jeden hlas a jedno violoncello, pod podloubím Domu Štěpánka Netolického. Žádná velká kapela, žádná velká světla. A přesně takhle to na Nový rok mělo být.</p><figure class=\"article-video\"><video controls preload=\"metadata\" playsinline poster=\"assets/img/blog/novy-rok-2027-trebon-ohlednuti/poster-bez-kridel.jpg\"><source src=\"assets/img/blog/novy-rok-2027-trebon-ohlednuti/trebon-bez-kridel.mp4\" type=\"video/mp4\">Váš prohlížeč neumí přehrát video.</video><figcaption>Bez křídel – František Zeman a Pavel Barnáš (violoncello), Třeboň 1. 1. 2027</figcaption></figure><h2>Když k písničce přijde violoncello</h2><p>S Pavlem už hrajeme i v kapele, ale ve dvou je to úplně jiné. Není se za co schovat a každý tón je slyšet. Písničky, které znáte z desky s kapelou, najednou zní komorně, i když stojíte venku na náměstí v čepici a v zimní bundě.</p><figure class=\"article-video\"><video controls preload=\"metadata\" playsinline poster=\"assets/img/blog/novy-rok-2027-trebon-ohlednuti/poster-mam-svy-chyby.jpg\"><source src=\"assets/img/blog/novy-rok-2027-trebon-ohlednuti/trebon-mam-svy-chyby.mp4\" type=\"video/mp4\">Váš prohlížeč neumí přehrát video.</video><figcaption>Mám svý chyby – jen kytara, hlas a violoncello</figcaption></figure><blockquote>Tři písničky, plné náměstí a violoncello. Takhle se mi začíná rok nejlíp.</blockquote><p>A na závěr trocha veselí. K Novému roku patří.</p><figure class=\"article-video\"><video controls preload=\"metadata\" playsinline poster=\"assets/img/blog/novy-rok-2027-trebon-ohlednuti/poster-devcata.jpg\"><source src=\"assets/img/blog/novy-rok-2027-trebon-ohlednuti/trebon-devcata.mp4\" type=\"video/mp4\">Váš prohlížeč neumí přehrát video.</video><figcaption>Děvčata – na závěr trocha veselí</figcaption></figure><h2>Díky, Třeboni!</h2><p>Děkuju <strong>vám všem, kdo jste přišli</strong>, poslouchali a začali rok s námi. Díky <strong>Pavlovi</strong> za krásné violoncello a pořadatelům za pozvání.</p><p>Do Třeboně se vrátíme v létě: <strong>2. července</strong> na festivalu <strong>Okolo Třeboně</strong>, tentokrát v pěti. Potom nás čeká <strong>10. července Bluestone Festival</strong> v Kamenici u Prahy a <strong>18. září Dozvuky prázdnin</strong> v Lomnici nad Lužnicí. Všechny termíny najdete v sekci <a href=\"index.html#koncerty\">Koncerty</a>.</p><p>Jestli jste na náměstí fotili nebo natáčeli, pošlete mi to na <a href=\"mailto:info@frantisekzeman.cz\">info@frantisekzeman.cz</a>. Moc rád se podívám. A do roku 2027 vám přeju hlavně zdraví, dobré lidi kolem sebe a hodně muziky.</p>",
+      "galerie": [
+        {
+          "obrazek": "assets/img/blog/novy-rok-2027-trebon-ohlednuti/franta-pavel.jpg",
+          "popisek": "František Zeman a Pavel Barnáš"
+        },
+        {
+          "obrazek": "assets/img/blog/novy-rok-2027-trebon-ohlednuti/pod-podloubim.jpg",
+          "popisek": "Ve dvou pod podloubím"
+        },
+        {
+          "obrazek": "assets/img/blog/novy-rok-2027-trebon-ohlednuti/zpev-cello.jpg",
+          "popisek": "Hlas, kytara a violoncello"
+        },
+        {
+          "obrazek": "assets/img/blog/novy-rok-2027-trebon-ohlednuti/dum-stepanka-netolickeho.jpg",
+          "popisek": "Dům Štěpánka Netolického na Masarykově náměstí"
+        },
+        {
+          "obrazek": "assets/img/blog/novy-rok-2027-trebon-ohlednuti/namesti.jpg",
+          "popisek": "Novoroční setkání v Třeboni"
+        }
+      ]
+    },
+    {
       "slug": "kterou-pisnicku-mam-nejradsi",
       "datum": "2026-12-30",
       "nadpis": "Kterou svoji písničku mám nejradši? Neumím to říct",
